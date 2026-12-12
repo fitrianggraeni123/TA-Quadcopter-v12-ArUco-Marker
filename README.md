@@ -1,7 +1,16 @@
 # TA-Quadcopter-v12-ArUco-Marker
 Quadcopter v12: Kaji Simulasi ROS2 dan Implementasi Uji Terbang Precision Landing
 
-## Isi repo
+## Dokumen
+
+| File | Isi |
+|---|---|
+| [docs/01-catatan-bimbingan.md](docs/01-catatan-bimbingan.md) | Arahan pembimbing, keputusan tim, pertanyaan yang belum dijawab |
+| [docs/02-materi-ta.md](docs/02-materi-ta.md) | Ruang lingkup, arsitektur, skenario uji, hasil sementara, batasan |
+| [docs/03-tutorial-yang-dijalankan.md](docs/03-tutorial-yang-dijalankan.md) | Langkah pemasangan dan percobaan yang sudah dijalankan, lengkap dengan bukti |
+| [docs/04-versi-software.md](docs/04-versi-software.md) | Versi software dan parameter kamera yang dipakai |
+
+## Skrip
 
 Bagian simulasi (PX4 SITL + Gazebo + ROS 2 + deteksi ArUco). Semua skrip hanya untuk SITL.
 
