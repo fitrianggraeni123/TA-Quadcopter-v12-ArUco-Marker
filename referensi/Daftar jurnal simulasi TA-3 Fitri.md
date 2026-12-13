@@ -2,6 +2,8 @@
 type: daftar
 tags: [jurnal]
 ---
+> PERINGATAN 13 Des 2026: catatan di folder ini dibuat dengan filter lama yang lebih longgar dan tidak memuat peringkat Scopus/SINTA. Beberapa tidak lolos aturan baru (Khazetdinov 2021 dan Khairunnisa 2025 prosiding, Pradika 2026 jurnal belum terverifikasi). Pakai `docs/05-referensi-jurnal.md` sebagai daftar utama.
+
 # Daftar jurnal simulasi TA-3 Fitri
 
 Disaring 13 Des 2026 untuk TA simulasi: PX4, SITL, Gazebo, ROS, atau ArUco untuk landing, terbit 2021 sampai 2026. Ringkasan di tiap catatan dari bacaan Claude, belum dibaca Fitri, jadi `status-baca` = `belum`. Versi tabel ada di `docs/05-referensi-jurnal.md`.
