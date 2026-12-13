@@ -9,6 +9,7 @@ Quadcopter v12: Kaji Simulasi ROS2 dan Implementasi Uji Terbang Precision Landin
 | [docs/02-materi-ta.md](docs/02-materi-ta.md) | Ruang lingkup, arsitektur, skenario uji, hasil sementara, batasan |
 | [docs/03-tutorial-yang-dijalankan.md](docs/03-tutorial-yang-dijalankan.md) | Langkah pemasangan dan percobaan yang sudah dijalankan, lengkap dengan bukti |
 | [docs/04-versi-software.md](docs/04-versi-software.md) | Versi software dan parameter kamera yang dipakai |
+| [docs/05-referensi-jurnal.md](docs/05-referensi-jurnal.md) | Daftar jurnal yang dipakai, tautan, dan catatan bacaan |
 
 ## Skrip
 
