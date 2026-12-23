@@ -10,6 +10,7 @@ Quadcopter v12: Kaji Simulasi ROS2 dan Implementasi Uji Terbang Precision Landin
 | [docs/03-tutorial-yang-dijalankan.md](docs/03-tutorial-yang-dijalankan.md) | Langkah pemasangan dan percobaan yang sudah dijalankan, lengkap dengan bukti |
 | [docs/04-versi-software.md](docs/04-versi-software.md) | Versi software dan parameter kamera yang dipakai |
 | [docs/05-referensi-jurnal.md](docs/05-referensi-jurnal.md) | Daftar jurnal yang dipakai, tautan, dan catatan bacaan |
+| [docs/06-catatan-bimbingan-minggu-7.md](docs/06-catatan-bimbingan-minggu-7.md) | Catatan bimbingan minggu ke-7: konsep sistem dan arahan proposal |
 | [referensi/](referensi/) | Satu catatan per jurnal (format Obsidian), mulai dari `Daftar jurnal simulasi TA-3 Fitri.md` |
 
 ## Skrip
